@@ -1,28 +1,28 @@
 class Millwright < Formula
   desc "Define your software factory as code"
   homepage "https://github.com/liatrio-labs/millwright"
-  version "0.0.32"
+  version "0.0.33"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.32/millwright-cli-v0.0.32-aarch64-apple-darwin.tar.gz"
-      sha256 "3f41d9bcab71824c03659df97fec713dc9837d5c9e16b1214fe5baa87142ffc3"
+      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.33/millwright-cli-v0.0.33-aarch64-apple-darwin.tar.gz"
+      sha256 "76f8adf7d52168f5ea0c4dc2e67ba5d6a01f9b0dbf9bd7bebda90ee9d01b2c95"
     end
     on_intel do
-      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.32/millwright-cli-v0.0.32-x86_64-apple-darwin.tar.gz"
-      sha256 "4f5802f2f86c03bf949d3f78707fab6aa08c01443682a2805050b70fd87c4449"
+      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.33/millwright-cli-v0.0.33-x86_64-apple-darwin.tar.gz"
+      sha256 "5508c3ba921a47b58a6266d8c371767be9ce1eead456e03c21c07e04da547760"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.32/millwright-cli-v0.0.32-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0e26d26ca5a370c4cd4fcd70fbca05d859933d09ac7044979e25f726e092fd11"
+      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.33/millwright-cli-v0.0.33-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "a87fc84cbaeaf262546d05274e953654d7e73a039d1e424164a40bc0a00f8062"
     end
     on_intel do
-      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.32/millwright-cli-v0.0.32-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ddf0b2052a1ad61fc15a39f262dc949bd9a2efa628222abd60d71cacbc5c0595"
+      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.33/millwright-cli-v0.0.33-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f35a1b68deb8df27dc13e34bb1e2ac817b8006e2057237f41dae859969b94c68"
     end
   end
 
