@@ -1,28 +1,28 @@
 class Millwright < Formula
   desc "Define your software factory as code"
   homepage "https://github.com/liatrio-labs/millwright"
-  version "0.0.33"
+  version "0.0.34"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.33/millwright-cli-v0.0.33-aarch64-apple-darwin.tar.gz"
-      sha256 "76f8adf7d52168f5ea0c4dc2e67ba5d6a01f9b0dbf9bd7bebda90ee9d01b2c95"
+      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.34/millwright-cli-v0.0.34-aarch64-apple-darwin.tar.gz"
+      sha256 "8b3a9bfca9aada6c609a0fcba9589938fbb77f9094a1646562bd0d02fbc02cc3"
     end
     on_intel do
-      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.33/millwright-cli-v0.0.33-x86_64-apple-darwin.tar.gz"
-      sha256 "5508c3ba921a47b58a6266d8c371767be9ce1eead456e03c21c07e04da547760"
+      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.34/millwright-cli-v0.0.34-x86_64-apple-darwin.tar.gz"
+      sha256 "4f8d4f629c12edd29de51ce7d074f9b5957c37f25259a53484f55a8c021d9136"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.33/millwright-cli-v0.0.33-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a87fc84cbaeaf262546d05274e953654d7e73a039d1e424164a40bc0a00f8062"
+      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.34/millwright-cli-v0.0.34-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1862d12e5041e2479ff49f31130ca15b130edc6f769914468c07f933a83dde9b"
     end
     on_intel do
-      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.33/millwright-cli-v0.0.33-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f35a1b68deb8df27dc13e34bb1e2ac817b8006e2057237f41dae859969b94c68"
+      url "https://github.com/liatrio-labs/millwright/releases/download/v0.0.34/millwright-cli-v0.0.34-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "bf208a7488332eb0d5424be8a960be9c51c1e90495dede9d05b63737ce4bfa2f"
     end
   end
 
